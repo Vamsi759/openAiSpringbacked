@@ -1,0 +1,28 @@
+/* MyComponent.css */
+.rr{
+     background-color: #cbecb1;
+     border: 5px solid #173302;
+     padding:50px;
+
+}
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+#main-title {
+  color: navy;
+  font-size: 2em;
+}
+
+.primary-button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
